@@ -281,6 +281,21 @@ plt.show()
 ```
 <img width="832" height="603" alt="image" src="https://github.com/user-attachments/assets/733e4be9-7c83-4c2f-9891-395c95f97d03" />
 
+# IMPLEMENTATION:
+1. Import the necessary libraries such as Matplotlib, NumPy, and Pandas.
+2. Create sample datasets for visualization using Python.
+3. Generate 2D plots and subplot diagrams to represent data.
+4. Implement sine waveforms using mathematical functions.
+5. Create bar graphs and line graphs to compare data values.
+6. Generate multiple line graphs with legends and labels.
+7. Customize plots using colors, markers, line styles, and axis limits.
+8. Create scatter plots to identify relationships between data points.
+9. Apply fill-between and stack plots to visualize multiple datasets.
+10. Generate smooth curves using spline interpolation.
+11. Create histograms to represent frequency distributions.
+12. Generate box plots to identify data distribution and outliers.
+13. Create pie charts to represent data in percentage form.
+14. Display all the generated visualizations using Matplotlib.
 
 # RESULT:
 
